@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murgu Unicity Symphony Engine V2.5.0</title>
+    <style>
+        :root {
+            --bg-color: #f7f9fa;
+            --container-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --accent-blue: #2563eb;
+            --accent-success: #16a34a;
+            --accent-alert: #dc2626;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--container-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            margin: 0 0 10px 0;
+            color: var(--text-main);
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .attribution {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin: 5px 0;
+        }
+
+        .attribution strong {
+            color: var(--text-main);
+        }
+
+        .input-group {
+            margin: 30px 0;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 16px;
+            font-size: 1.1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            box-sizing: border-box;
+            background-color: #f8fafc;
+            color: var(--text-main);
+            font-family: monospace;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            border-color: var(--accent-blue);
+            background-color: #fff;
+        }
+
+        button {
+            background-color: var(--accent-blue);
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        .matrix-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .matrix-card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .matrix-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .matrix-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-main);
+            font-family: monospace;
+        }
+
+        .log-section {
+            margin-top: 40px;
+            background: #0f172a;
+            color: #f8fafc;
+            padding: 25px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 0.9rem;
+            max-height: 250px;
+            overflow-y: auto;
+            border: 1px solid #1e293b;
+        }
+
+        .log-title {
+            color: #38bdf8;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-family: sans-serif;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.05em;
+        }
+
+        .log-entry {
+            margin: 4px 0;
+            border-left: 2px solid #334155;
+            padding-left: 10px;
+        }
+
+        .protocol-note {
+            margin-top: 30px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Murgu Unicity Symphony Engine V2.5.0</h1>
+        <div class="attribution">Method Architecture Concept & Domain Expansion Genesis: <strong>Physicist Ion Murgu (Ohio, USA)</strong></div>
+        <div class="attribution">High-Dimensional Vector Optimization & Audio Sonification Tuning: <strong>Gemini Open Source Contribution</strong></div>
+    </header>
+
+    <div class="input-group">
+        <label for="startValue">Enter Precise Baseline Coordinate Number:</label>
+        <input type="text" id="startValue" value="7" placeholder="Input sequence integer...">
+    </div>
+
+    <!-- Fixed: Removed inline onclick attribute to isolate the element boundary safely -->
+   
+    <button id="symphonyTrigger">▶ Run Extended Execution Vector</button>
+
+    <h3>📊 Murgu G₆ Grid Telemetry Matrix</h3>
+    <div class="matrix-grid">
+        <div class="matrix-card">
+            <div class="matrix-label">Total Steps</div>
+            <div class="matrix-value" id="telemetrySteps">0</div>
+        </div>
+        <div class="matrix-card">
+            <div class="matrix-label">LET Node Hits</div>
+            <div class="matrix-value" id="telemetryLET">0</div>
+        </div>
+        <div class="matrix-card">
+            <div class="matrix-label">Peak Reached</div>
+            <div class="matrix-value" id="telemetryPeak">0</div>
+        </div>
+    </div>
+
+    <div class="log-title">🛡 Boundary Log: LDN Real-Time Tracking Layer</div>
+    <div class="log-section" id="realtimeLogger">
+        System monitoring active. Awaiting calculation genesis...
+    </div>
+
+    <div class="protocol-note">
+        <strong>V2.5.0 Deployment Protocol:</strong> This infrastructure preserves an absolute static DOM footprint. Data tracking arrays mutate values instantly inside the background register context to prevent localized runtime leaks during infinite-scale dimensional exploration.
+    </div>
+</div>
+
+<script>
+    // Isolated Audio Context Scope
+    let audioCtx = null;
+    let mainOutputGain = null;
+    let sequenceIntervalId = null;
+
+    function buildAudioContextSpace() {
+        if (!audioCtx) {
+            const AudioCtxClass = window.AudioContext || window.webkitAudioContext;
+            audioCtx = new AudioCtxClass();
+            mainOutputGain = audioCtx.createGain();
+            mainOutputGain.gain.setValueAtTime(0.12, audioCtx.currentTime); // Standard normalized volume threshold
+            mainOutputGain.connect(audioCtx.destination);
+        }
+    }
+
+    /**
+     * Structural Audio Waveform Vector Synthesis Engine
+     */
+    function voiceTraceStep(pitchValue, trajectoryVector) {
+        buildAudioContextSpace();
+        if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+        }
+
+        const now = audioCtx.currentTime;
+        const toneSelector = Number(pitchValue % 24n);
+        
+        // Balanced pentatonic scalar array to guarantee acoustic harmony across vast numerical intervals
+        const structuralPentatonicScale = [130.81, 146.83, 164.81, 196.00, 220.00, 261.63, 293.66, 329.63, 392.00, 440.00, 523.25];
+        const primaryFrequency = structuralPentatonicScale[toneSelector % structuralPentatonicScale.length];
+
+        const generatorNode = audioCtx.createOscillator();
+        const acousticFilter = audioCtx.createBiquadFilter();
+        const volumeNode = audioCtx.createGain();
+
+        generatorNode.connect(acousticFilter);
+        acousticFilter.connect(volumeNode);
+        volumeNode.connect(mainOutputGain);
+
+        // Algorithmic Timbre Modulation Loops
+        if (trajectoryVector === "ASCENT") {
+            generatorNode.type = 'sawtooth';
+            acousticFilter.type = 'lowpass';
+            acousticFilter.frequency.setValueAtTime(1400, now);
+            acousticFilter.frequency.exponentialRampToValueAtTime(350, now + 0.18);
+            
+            volumeNode.gain.setValueAtTime(0.18, now);
+            volumeNode.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+            
+            generatorNode.frequency.setValueAtTime(primaryFrequency, now);
+            generatorNode.start(now);
+            generatorNode.stop(now + 0.22);
+
+        } else if (trajectoryVector === "DESCENT") {
+            generatorNode.type = 'sine';
+            acousticFilter.type = 'lowpass';
+            acousticFilter.frequency.setValueAtTime(450, now);
+            
+            const dynamicOctaveDescent = primaryFrequency / 2;
+            
+            volumeNode.gain.setValueAtTime(0.15, now);
+            volumeNode.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+            
+            generatorNode.frequency.setValueAtTime(primaryFrequency, now);
+            generatorNode.frequency.linearRampToValueAtTime(dynamicOctaveDescent, now + 0.28);
+            generatorNode.start(now);
+            generatorNode.stop(now + 0.32);
+
+        } else if (trajectoryVector === "STABILITY_ANCHOR") {
+            generatorNode.type = 'triangle';
+            acousticFilter.type = 'bandpass';
+            acousticFilter.frequency.setValueAtTime(220, now);
+            
+            volumeNode.gain.setValueAtTime(0.25, now);
+            volumeNode.gain.exponentialRampToValueAtTime(0.001, now + 0.7);
+            
+            generatorNode.frequency.setValueAtTime(primaryFrequency * 0.5, now); 
+
+
+
+
+    //   --border-color
+    
+    generatorNode.start(now);
+generatorNode.stop(now + 0.72);
+}
+}
+/**
+* Core Pipeline Execution Block
+*/
+function executeSymphonyPipeline() {
+if (sequenceIntervalId) {
+clearInterval(sequenceIntervalId);
+sequenceIntervalId = null;
+document.getElementById("symphonyTrigger").innerText = "▶ Run Extended Execution Vector";
+return;
+}
+const inputRaw = document.getElementById("startValue").value;
+let activeRegister = 1n;
+try {
+activeRegister = BigInt(inputRaw);
+if (activeRegister <= 0n) throw new Error();
+} catch(e) {
+alert("Execution halted: Parameter input context requires a positive integer value.");
+return;
+}
+document.getElementById("symphonyTrigger").innerText = "■ Terminate Calculation Tracking";
+const logDisplay = document.getElementById("realtimeLogger");
+logDisplay.innerText = ""; // Clear baseline window losslessly
+let counterSteps = 0;
+let counterLET = 0;
+let registerPeak = activeRegister;
+// Visual telemetry link references
+const viewSteps = document.getElementById("telemetrySteps");
+const viewLET = document.getElementById("telemetryLET");
+const viewPeak = document.getElementById("telemetryPeak");
+sequenceIntervalId = setInterval(() => {
+if (activeRegister <= 1n) {
+voiceTraceStep(activeRegister, "STABILITY_ANCHOR");
+const terminalNode = document.createElement("div");
+terminalNode.className = "log-entry";
+terminalNode.style.color = "#10b981";
+
+
+ // terminalNode.innerText = [Convergence Confirmed] Baseline reached at coordinate step: ${counterSteps};
+ 
+ terminalNode.innerText = "[Convergence Confirmed] Baseline reached at coordinate step: " + counterSteps;
+
+logDisplay.appendChild(terminalNode);
+logDisplay.scrollTop = logDisplay.scrollHeight;
+clearInterval(sequenceIntervalId);
+sequenceIntervalId = null;
+document.getElementById("symphonyTrigger").innerText = "▶ Run Extended Execution Vector";
+return;
+}
+counterSteps++;
+let dynamicVector = "DESCENT";
+// Evaluate G6 Partition Modular Attributes
+if (activeRegister % 2n !== 0n) {
+// Odd transformation tracking
+const residueMod = activeRegister % 6n;
+if (residueMod === 1n || residueMod === 5n) {
+counterLET++;
+}
+activeRegister = activeRegister * 3n + 1n;
+dynamicVector = "ASCENT";
+if (activeRegister > registerPeak) {
+registerPeak = activeRegister;
+}
+} else {
+// Even division execution tracking
+activeRegister = activeRegister / 2n;
+dynamicVector = "DESCENT";
+}
+// In-Place Telemetry Updates to preserve static memory footprint boundaries
+viewSteps.innerText = counterSteps.toString();
+viewLET.innerText = counterLET.toString();
+viewPeak.innerText = registerPeak.toString();
+// Trace directly into the sound output buffer matrix
+voiceTraceStep(activeRegister, dynamicVector);
+// Print updates to log display context
+const nodeEntry = document.createElement("div");
+nodeEntry.className = "log-entry";
+
+
+// nodeEntry.innerText = Step ${counterSteps} -> Vector: ${dynamicVector} | Coordinate Register: ${activeRegister.toString()};
+
+nodeEntry.innerText = "Step " + counterSteps + " -> Vector: " + dynamicVector + " | Coordinate Register: " + activeRegister.toString();
+
+
+logDisplay.appendChild(nodeEntry);
+logDisplay.scrollTop = logDisplay.scrollHeight;
+if (counterSteps >= 5000) { // Safety ceiling to prevent runtime locking in standard contexts
+clearInterval(sequenceIntervalId);
+sequenceIntervalId = null;
+document.getElementById("symphonyTrigger").innerText = "▶ Run Extended Execution Vector";
+}
+}, 120); // Balanced scheduling window interval for processing speeds
+}
+// Fixed Context Hook: Wait for DOM construction to link the trigger cleanly
+window.addEventListener("DOMContentLoaded", () => {
+const actionButton = document.getElementById("symphonyTrigger");
+if (actionButton) {
+actionButton.addEventListener("click", executeSymphonyPipeline);
+}
+});
+// ========================================================
+// EXTENSION HOOKS: Safe Global Lifecycle Registration
+// ========================================================
+
+// Explicitly bind the execution loop to the global context 
+window.executeSymphonyPipeline = executeSymphonyPipeline;
+window.voiceTraceStep = voiceTraceStep;
+window.buildAudioContextSpace = buildAudioContextSpace;
+
+// Wait for the browser to construct the page layout before attaching the click trigger
+window.addEventListener("DOMContentLoaded", () => {
+    const triggerButton = document.getElementById("symphonyTrigger");
+    if (triggerButton) {
+        triggerButton.addEventListener("click", window.executeSymphonyPipeline);
+    }
+});
+
+
+</script>
+
+ </body>
+ 
+   </html> 
