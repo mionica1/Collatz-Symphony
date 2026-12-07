@@ -13,6 +13,8 @@ Implements in-place overwriting, a static DOM footprint to lock RAM consumption,
 Maps computational tracing transitions to real-time audio frequencies via the Web Audio API, supported by `index.html` and formal documentation.
 
 For complete academic details, BibTeX citations, and intellectual property notices, please refer to the official repository and documentation at {Link: collatzconjectureend.com https://collatzconjectureend.com}.
+
+
 # Murgu Unicity Symphony Engine (Collatz G₆ Acoustic Sonification)
 
 **Method Architecture & Domain Expansion Genesis:** Physicist Ion Murgu (Ohio, USA)  
@@ -27,7 +29,7 @@ The **Murgu Unicity Symphony Engine** translates arbitrary-precision (`BigInt`) 
 
 ## Version Releases
 
-* **[V3.2.0 — Concert Hall Edition](https://collatzconjectureend.com)** (`Collatz_Symphony_Creator_V_3_2.html`) *(Latest)*
+* **[V3.2.0 — Concert Hall Edition](https://collatzconjectureend.com/Collatz_Symphony_Creator_V_3_2.html) *(Latest)*
   * **Concert Hall DSP:** Warm low-pass acoustic filter with stereo feedback reverb.
   * **One-Click Audio Recording:** Built-in `MediaRecorder` stream capture to export performances directly as `.webm` audio files.
   * **Live Bit-Depth Telemetry:** Real-time binary bit-length tracking for high-bit `BigInt` seeds (e.g., 72-bit coordinate `2727132157921334577773`).
@@ -37,7 +39,7 @@ The **Murgu Unicity Symphony Engine** translates arbitrary-precision (`BigInt`) 
     * **Concert Piano:** Descending even halvings ($n / 2$).
     * **Cello Bass Drone:** Structural $G_6$ congruence checkpoints ($n \equiv 0, 3 \pmod 6$).
     * **Celestial Chime:** New trajectory peak milestones.
-* **[V3.0.0 — Multi-Instrument Soloist](https://collatzconjectureend.com)** (`Collatz_Symphony_Creator_V_3_0.html`)
+* **[V3.0.0 — Multi-Instrument Soloist](https://collatzconjectureend.com/Collatz_Symphony_Creator_V_3_0.html)** (`Collatz_Symphony_Creator_V_3_0.html`)
   * Introduces live switching between Concert Piano, Solo Violin, and Dual Harmonic Synth with real-time tempo control and $G_6$ residue tracking.
 
 ## How to Run
