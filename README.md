@@ -13,3 +13,33 @@ Implements in-place overwriting, a static DOM footprint to lock RAM consumption,
 Maps computational tracing transitions to real-time audio frequencies via the Web Audio API, supported by `index.html` and formal documentation.
 
 For complete academic details, BibTeX citations, and intellectual property notices, please refer to the official repository and documentation at {Link: collatzconjectureend.com https://collatzconjectureend.com}.
+# Murgu Unicity Symphony Engine (Collatz G₆ Acoustic Sonification)
+
+**Method Architecture & Domain Expansion Genesis:** Physicist Ion Murgu (Ohio, USA)  
+**Web Audio DSP, Polyphonic Synthesis & Vector Optimization:** Google Gemini Open Source Contribution  
+
+**Official Live Portal:** [collatzconjectureend.com](https://collatzconjectureend.com)
+
+---
+
+## Overview
+The **Murgu Unicity Symphony Engine** translates arbitrary-precision (`BigInt`) trajectories of the Collatz Conjecture ($3n+1$) and the **Murgu $G_6$ ($\pmod 6$) Structural Coordinate Grid** into real-time polyphonic music using the browser's native Web Audio API.
+
+## Version Releases
+
+* **[V3.2.0 — Concert Hall Edition](https://collatzconjectureend.com)** (`Collatz_Symphony_Creator_V_3_2.html`) *(Latest)*
+  * **Concert Hall DSP:** Warm low-pass acoustic filter with stereo feedback reverb.
+  * **One-Click Audio Recording:** Built-in `MediaRecorder` stream capture to export performances directly as `.webm` audio files.
+  * **Live Bit-Depth Telemetry:** Real-time binary bit-length tracking for high-bit `BigInt` seeds (e.g., 72-bit coordinate `2727132157921334577773`).
+* **[V3.1.0 — Polyphonic Ensemble](https://collatzconjectureend.com/Collatz_Symphony_Creator_V_3_1.html)** (`Collatz_Symphony_Creator_V_3_1.html`)
+  * **4-Voice Chamber Orchestration:** Simultaneous mapping of mathematical events to distinct instruments:
+    * **Solo Violin:** Ascending odd expansions ($3n + 1$).
+    * **Concert Piano:** Descending even halvings ($n / 2$).
+    * **Cello Bass Drone:** Structural $G_6$ congruence checkpoints ($n \equiv 0, 3 \pmod 6$).
+    * **Celestial Chime:** New trajectory peak milestones.
+* **[V3.0.0 — Multi-Instrument Soloist](https://collatzconjectureend.com)** (`Collatz_Symphony_Creator_V_3_0.html`)
+  * Introduces live switching between Concert Piano, Solo Violin, and Dual Harmonic Synth with real-time tempo control and $G_6$ residue tracking.
+
+## How to Run
+1. Play directly online via the official links above, **or**
+2. Download any `.html` file from this repository and open it locally in any modern web browser (Chrome, Edge, Firefox, Safari). No server or installation is required.
