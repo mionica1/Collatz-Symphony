@@ -1,3 +1,6 @@
+> **Official Provenance & Priority Record:**  
+> Originated by **Physicist Ion Murgu (Ohio, USA)** — building upon his published 2024 *Murgu Table2To3* and $G_6$ modular trajectory framework (*ISBN 978-1-63972-042-2*) and developed through consecutive public releases on [collatzconjectureend.com](https://collatzconjectureend.com) and [https://github.com](https://github.com). Software engineering, Web Audio DSP, and MIDI synthesis implemented in collaboration with **Google Gemini**.
+
 # Collatz-Symphony
 # Collatz-Symphony Engine (V2.5.1)
 
