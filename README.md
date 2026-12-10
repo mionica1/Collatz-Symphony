@@ -47,8 +47,14 @@ Every version of **Collatz-Symphony** began with the original idea, mathematical
 * **The Initiator's Idea:** Conceived originally as a high-magnitude Collatz Conjecture tester capable of exploring large integers around $2^{70}$ through the lens of modular base-6 grids ($G_6$), *Murgu Table2To3* coordinate structures, and *Functional Divergence*, Ion Murgu envisioned marking every numerical step toward unity with sound—transforming an abstract number-theory problem into a living musical and educational experience for humanity.
 * **Continuing Legacy:** While AI-assisted engineering brought the chamber orchestra synthesis and MIDI tools to life, the foundational concept, mathematical architecture, and driving creative spark belong to **Ion Murgu** as the project's **Initiator**.
 
+
+
+
 ---
 
 ## License & Attribution
 * **Software Source Code:** Licensed under the [MIT License](https://opensource.org) — Copyright (c) 2026 Ion Murgu.
 * **Generated Compositions (`.mid` / `.webm`):** Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org). Composers and creators are free to perform, arrange, and publish generated music with attribution to *Physicist Ion Murgu — Collatz Symphony Creator (collatzconjectureend.com)*.
+> ** To make easy My work - I will keep here also anterior README.md  **
+> **   **
+https://github.com/mionica1/Collatz-Symphony
