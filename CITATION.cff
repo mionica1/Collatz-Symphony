@@ -16,8 +16,6 @@ keywords:
   - Web Audio API
   - MIDI
 
-
-cff-version: 1.2.0
 message: "If you use this software or its generated compositions, please cite it as below."
 title: "Collatz-Symphony: Arbitrary-Precision Trajectory Sonification & Algorithmic Composition Engine"
 version: "4.3.0"
