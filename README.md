@@ -3,6 +3,7 @@
 
 
 # Collatz-Symphony (V4.4 — Expressive Chamber Orchestra Edition)
+* **[V4.4 — Expressive Chamber Orchestra Edition](https://collatzconjectureend.com/Collatz_Symphony_Creator_V_4_4.html))** (`Collatz_Symphony_Creator_V_4_4.html`)
 
 **Official Live Portal:** https://collatzconjectureend.com
 
@@ -27,6 +28,7 @@
 ---
 
 ## What's New in V4.3 (Composer Edition)
+* * **[V4.3 — Composer Edition]([(https://collatzconjectureend.com/Collatz_Symphony_Creator_V_4_3.html)])** (`Collatz_Symphony_Creator_V_4_3.html`)
 * **Composer Positive Mode:** Live harmonic scale selector allowing composers to map trajectories onto uplifting, consonant tonalities (**C Major**, **F Lydian**, **G Major Pentatonic**, and **D Major**) with automatic root-octave cadence resolution at $1$.
 * **One-Click Standard MIDI Export (`.mid`):** Built-in zero-dependency binary MIDI encoder that exports polyphonic tracks (Channel 1 String Ensemble for $3n + 1$ steps; Channel 2 Acoustic Grand Piano for $n / 2$ steps) ready for **MuseScore**, **Logic Pro**, **Finale**, or **Ableton Live**.
 * **Live Visual Pitch & Peak Canvas:** Synchronized HTML5 `<canvas>` displaying ascending odd violin bars (gold), descending even piano bars (sky blue), and record trajectory peak markers in real time.
