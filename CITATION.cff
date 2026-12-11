@@ -1,24 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or its generated compositions, please cite it as below."
 title: "Collatz-Symphony: Expressive Chamber Orchestra Edition"
-version: 4.4.0
-date-released: 2026-12-10
-authors:
-  - family-names: "Murgu"
-    given-names: "Ion"
-url: "https://collatzconjectureend.com"
-repository-code: "https://github.com"
-license: MIT
-keywords:
-  - Collatz Conjecture
-  - Algorithmic Composition
-  - Data Sonification
-  - Web Audio API
-  - MIDI
-
-message: "If you use this software or its generated compositions, please cite it as below."
-title: "Collatz-Symphony: Arbitrary-Precision Trajectory Sonification & Algorithmic Composition Engine"
-version: "4.3.0"
+version: "4.4.0"
 date-released: 2026-12-10
 authors:
   - family-names: "Murgu"
@@ -26,11 +9,12 @@ authors:
     affiliation: "Independent Physicist (Ohio, USA)"
 url: "https://collatzconjectureend.com"
 repository-code: "https://github.com"
-license: "MIT"
+license: MIT
 keywords:
   - "Collatz Conjecture"
   - "Algorithmic Composition"
-  - "Sonification"
+  - "Data Sonification"
   - "Functional Divergence"
   - "BigInt"
   - "Web Audio API"
+  - "MIDI"
