@@ -1,6 +1,23 @@
 > **Official Provenance & Priority Record:**  
 > Originated by **Physicist Ion Murgu (Ohio, USA)** — building upon his published 2024 *Murgu Table2To3* and $G_6$ modular trajectory framework (*ISBN 978-1-63972-042-2*) and developed through consecutive public releases on [collatzconjectureend.com](https://collatzconjectureend.com) and [https://github.com](https://github.com). Software engineering, Web Audio DSP, and MIDI synthesis implemented in collaboration with **Google Gemini**.
 
+
+# Collatz-Symphony (V4.4 — Expressive Chamber Orchestra Edition)
+
+**Official Live Portal:** https://collatzconjectureend.com
+
+## What's New in V4.4
+- **Expressive Phrasing Engine:** Maps odd steps ($3n + 1$) to sustained violin notes and even steps ($n / 2$) to rapid piano cascades, with a live toggle to switch between expressive and uniform timing.
+- **Harmonic String Pad Accompaniment:** Adds a polyphonic string pad (MIDI Channel 3 / Program 49) that shifts chords at modular $G_6 \equiv 0, 3 \pmod 6$ checkpoints and new trajectory peaks.
+- **Visual & Audio Upgrades:** Includes a dedicated String Pad mix slider and violet chord-shift markers on the real-time canvas.
+
+## Release History
+- **V4.4 (Latest — Dec 2026):** Added Expressive Phrasing note durations and Harmonic String Pad accompaniment across Web Audio and `.mid` export.
+- **V4.3:** Added *Composer Positive Mode* scale selector, zero-dependency `.mid` export, and real-time pitch/peak canvas.
+- **V4.2 – V2.4.0:** Earlier polyphonic chamber synthesis, `.webm` recording, and lossless `BigInt` DOM engine releases.
+
+
+
 # Collatz-Symphony (V4.3 — Composer Edition)
 
 **Official Live Application (Latest V4.3):** [https://collatzconjectureend.com](https://collatzconjectureend.com)
