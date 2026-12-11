@@ -20,7 +20,7 @@
 
 
 # Collatz-Symphony (V4.3 — Composer Edition)
-* * **[V4.3 — Composer Edition]([(https://collatzconjectureend.com/Collatz_Symphony_Creator_V_4_3.html)])** (`Collatz_Symphony_Creator_V_4_3.html`)
+* **[V4.3 — Composer Edition](https://collatzconjectureend.com/Collatz_Symphony_Creator_V_4_3.html))** (`Collatz_Symphony_Creator_V_4_3.html`)
 **Official Live Application (Latest V4.3):** [https://collatzconjectureend.com](https://collatzconjectureend.com)
 
 **Collatz-Symphony** is an open-access, browser-based algorithmic composition engine and high-precision mathematical trajectory tester. It transforms arbitrary-precision Collatz Conjecture ($3n + 1$) trajectories—including large integers around $2^{70}$ and beyond—into chamber orchestra music, real-time visual pitch graphs, and standard downloadable MIDI scores.
