@@ -52,6 +52,15 @@
 * **V3.2.0:** Added concert hall low-pass filtering, `.webm` audio recording, and live bit-depth telemetry.
 * **V3.1.0 (`V_3_1`):** Introduced 4-voice polyphonic chamber orchestration and $G_6$ residue tracking.
 * **V2.4.0 – V2.5.0:** Foundational lossless `BigInt` DOM architecture and initial trajectory sonification engine.
+---
+
+## Companion Project: Number Theory Cosmic Symphony — MCVR (`3x − 1`)
+
+Together with **Collatz-Symphony ($3n + 1$)**, this project forms a twin pillar of the **Number Theory Cosmic Symphony** initiative by **Physicist Ion Murgu (Ohio, USA)**. Explore the companion $3x - 1$ **Murgu Conjecture Vicious Redundancy (MCVR)** chamber strings and concert piano synthesizer, featuring 10-odd rolling cycle detection and multi-pass cycle reverberation (**USA ISBN-978-1-63972-055-2**):
+
+* **GitHub Repository:** [mionica1/Number-Theory-Cosmic-Symphony](https://github.com)
+* **Live Portal & MCVR Manuscript:** [h-intel.com/mcvr/](https://h-intel.com/mcvr/)
+* **MCVR Symphony Creator V1.2:** [Launch V1.2](https://h-intel.com)
 
 ---
 
@@ -130,3 +139,14 @@ The **Murgu Unicity Symphony Engine** translates arbitrary-precision (`BigInt`) 
 ## How to Run
 1. Play directly online via the official links above, **or**
 2. Download any `.html` file from this repository and open it locally in any modern web browser (Chrome, Edge, Firefox, Safari). No server or installation is required.
+
+   ---
+
+## Companion Project: Number Theory Cosmic Symphony — MCVR (`3x − 1`)
+
+Together with **Collatz-Symphony ($3n + 1$)**, this project forms a twin pillar of the **Number Theory Cosmic Symphony** initiative by **Physicist Ion Murgu (Ohio, USA)**. Explore the companion $3x - 1$ **Murgu Conjecture Vicious Redundancy (MCVR)** chamber strings and concert piano synthesizer, featuring 10-odd rolling cycle detection and multi-pass cycle reverberation (**USA ISBN-978-1-63972-055-2**):
+
+* **GitHub Repository:** [mionica1/Number-Theory-Cosmic-Symphony](https://github.com/mionica1/Number-Theory-Cosmic-Symphony)
+* **Live Portal & MCVR Manuscript:** [h-intel.com/mcvr/](https://h-intel.com/mcvr/)
+* **MCVR Symphony Creator V1.2:** [Launch V1.2](https://h-intel.com/mcvr/MCVR_Symphony_Creator_V_1_2.html)
+
