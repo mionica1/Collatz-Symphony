@@ -11,9 +11,16 @@ contributors:
     role: "Web Audio API Synthesis, Type-1 Multi-Track MIDI Architecture & UI Implementation"
 version: "4.5.0"
 date-released: "2026-12-30"
-url: "https://collatzconjectureend.com"
+url: "https://collatzconjectureend.com/Collatz_Symphony_Creator_V_4_5.html"
 repository-code: "https://github.com"
 license: "MIT"
+identifiers:
+  - type: other
+    value: "ISBN-978-1-63972-055-2"
+    description: "Murgu Table2To3 Monograph"
+  - type: other
+    value: "ISBN-978-1-63972-042-2"
+    description: "Collatz Table2To3 & G6 Framework"
 keywords:
   - "collatz-conjecture"
   - "murgu-table2to3"
