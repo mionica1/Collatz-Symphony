@@ -1,6 +1,57 @@
 > **Official Provenance & Priority Record:**  
 > Originated by **Physicist Ion Murgu (Ohio, USA)** — building upon his published 2024 *Murgu Table2To3* and $G_6$ modular trajectory framework (*ISBN 978-1-63972-042-2*) and developed through consecutive public releases on [collatzconjectureend.com](https://collatzconjectureend.com) and [https://github.com](https://github.com). Software engineering, Web Audio DSP, and MIDI synthesis implemented in collaboration with **Google Gemini**.
 
+# Collatz Symphony Creator V4.5 — Multi-Track Symphonic Edition
+
+**Deterministic Number-Theoretic Sonification & 4-Track DAW MIDI Engine ($3n + 1$)**
+
+* **Live Web Application (Primary):** [Collatz Symphony Creator V4.5 on collatzconjectureend.com](https://collatzconjectureend.com/Collatz_Symphony_Creator_V_4_5.html)
+* **Mirror Portal:** [Collatz Symphony Creator V4.4 on h-intel.com](https://h-intel.com)
+* **Theoretical Framework & Monograph:** [Murgu Table2To3 & $\mathbb{G}_6$ Group Theory Framework](https://collatzconjectureend.com) (USA ISBN-978-1-63972-055-2 & ISBN-978-1-63972-042-2)
+* **Companion Repository:** [mionica1/Number-Theory-Cosmic-Symphony](https://github.com) ($3x - 1$ MCVR Domain)
+
+---
+
+## Overview
+
+**Collatz Symphony Creator V4.5** translates deterministic Collatz trajectories ($3n + 1$)—including arbitrary-precision `BigInt` seeds beyond $2^{70}$—into a structured 4-voice orchestral arrangement using the native Web Audio API and a built-in Type-1 multi-track MIDI exporter.
+
+Rather than mapping integers to raw, unquantized frequencies, Version 4.5 separates parity transitions and modular congruence milestones ($\mathbb{G}_6$) into distinct orchestral voices so listeners, students, and composers can hear the structural dynamics of a trajectory in real time.
+
+---
+
+## 4-Voice Event-Driven Orchestration & MIDI Mapping
+
+When exporting a `.mid` file (`Collatz_Symphony_V4.5_4Track_seed_<N>.mid`), the engine generates a **Type-1 Multi-Track Standard MIDI File** with four separate, named staves ready for Digital Audio Workstations (Logic Pro, Cubase, Ableton Live, MuseScore):
+
+* **Track 1 — Violin Ensemble ($3n + 1$ Expansion):** Detuned 3-oscillator string section with subtle vibrato triggered on odd expansion steps (GM Program 48, Channel 1).
+* **Track 2 — Concert Piano ($n / 2$ Contraction):** Multi-harmonic overtone piano triggered on even division steps (GM Program 0, Channel 2).
+* **Track 3 — Cello Bass Anchor ($\mathbb{G}_6$ Milestones):** Low-register harmonic foundation triggered when trajectories pass through $\mathbb{G}_6 \equiv 0$ or $3$ (GM Program 42, Channel 3).
+* **Track 4 — Peak Chime & $2^k$ Timpani (Inflection Points):** Celestial chime on every new trajectory maximum, paired with a resonant timpani strike upon entering the final $2^k \to 1$ power-of-two cascade (GM Program 14, Channel 4).
+
+---
+
+## Key Features in V4.5
+
+* **Arbitrary-Precision `BigInt` Engine:** Computes and sonifies seeds well past $2^{70}$ without floating-point overflow.
+* **Composer Harmonic Modes:** Quantizes integer residues into **F Lydian**, **C Major**, **G Major Pentatonic**, or **D Major**.
+* **Real-Time Telemetry & Visualizer:** Displays step count, $\mathbb{G}_6$ residue class, bit depth, parity bars, and peak markers.
+* **Direct Browser Exports:** One-click `.webm` audio capture and 4-track `.mid` export with zero external dependencies.
+
+---
+
+## Project Origin & Attribution
+
+* **Original Mathematical Scope & Architecture:** **Physicist Ion Murgu** (Ohio, USA) — Author of *Murgu Table2To3* and the $\mathbb{G}_6$ parity/modular framework.
+* **Software Implementation & Synthesis:** Web Audio API synthesis, multi-track MIDI binary encoder, and UI developed in collaboration with **Google Gemini**.
+
+---
+
+## License
+
+* **Source Code:** Licensed under the [MIT License](https://opensource.org) (&copy; 2026 Ion Murgu).
+* **Generated Audio & MIDI Compositions:** Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org).
+
 
 # Collatz-Symphony (V4.4 — Expressive Chamber Orchestra Edition)
 * **[V4.4 — Expressive Chamber Orchestra Edition](https://collatzconjectureend.com/Collatz_Symphony_Creator_V_4_4.html))** (`Collatz_Symphony_Creator_V_4_4.html`)
