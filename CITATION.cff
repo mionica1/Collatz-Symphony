@@ -1,20 +1,25 @@
 cff-version: 1.2.0
-message: "If you use this software or its generated compositions, please cite it as below."
-title: "Collatz-Symphony: Expressive Chamber Orchestra Edition"
-version: "4.4.0"
-date-released: 2026-12-10
+title: "Collatz Symphony Creator V4.5 — Multi-Track Symphonic Edition"
+message: "If you use this software or its generated 4-track MIDI/audio compositions in academic research, teaching, or musical works, please cite it using the metadata below."
+type: software
 authors:
   - family-names: "Murgu"
     given-names: "Ion"
-    affiliation: "Independent Physicist (Ohio, USA)"
+    affiliation: "Independent Researcher & Physicist, Ohio, USA"
+contributors:
+  - name: "Google Gemini"
+    role: "Web Audio API Synthesis, Type-1 Multi-Track MIDI Architecture & UI Implementation"
+version: "4.5.0"
+date-released: "2026-12-30"
 url: "https://collatzconjectureend.com"
 repository-code: "https://github.com"
-license: MIT
+license: "MIT"
 keywords:
-  - "Collatz Conjecture"
-  - "Algorithmic Composition"
-  - "Data Sonification"
-  - "Functional Divergence"
-  - "BigInt"
-  - "Web Audio API"
-  - "MIDI"
+  - "collatz-conjecture"
+  - "murgu-table2to3"
+  - "number-theory"
+  - "web-audio-api"
+  - "algorithmic-composition"
+  - "multi-track-midi"
+  - "bigint"
+abstract: "An arbitrary-precision (BigInt > 2^70) Collatz Conjecture (3n+1) trajectory analyzer and 4-voice event-driven Web Audio synthesizer with Type-1 multi-track MIDI export for composers and researchers."
